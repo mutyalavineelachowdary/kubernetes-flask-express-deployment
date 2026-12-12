@@ -18,9 +18,7 @@ Kubernetes_Vineela/
 ├── k8s/                                  # Kubernetes manifests
 │   ├── backend.yaml                      # Deployment (2 replicas) + ClusterIP Service (Port 5000)
 │   └── frontend.yaml                     # Deployment (2 replicas) + NodePort Service (Port 3000)
-├── screenshots/                          # Deployment verification screenshots (Figures 1-6)
 ├── Kubernetes_Deployment_Report.docx     # Complete Word report with embedded screenshots
-├── Kubernetes_Deployment_Report.md       # Markdown submission report
 └── README.md
 ```
 
